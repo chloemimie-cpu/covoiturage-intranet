@@ -47,8 +47,8 @@ afin de favoriser le covoiturage entre les sites de l'entreprise.
 
 | Rôle | Identifiant | Mot de passe |
 |---|---|---|
-| Administrateur | alexandre.martin@email.fr | $2y$10$ |
-| Employé | sophie.dubois@email.fr | $2y$10$ |
+| Administrateur | alexandre.martin@email.fr | Covoit2026! |
+| Employé | sophie.dubois@email.fr | Covoit2026! |
 
 ## Tests et qualité du code
 
