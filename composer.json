@@ -12,7 +12,16 @@
         "psr-4": {
             "Tests\\": "tests/"
         }
+        
     },
+    "scripts": {
+    "start": [
+        "Composer\\Config::disableProcessTimeout",
+        "php -S localhost:8000 -t public"
+    ],
+    "test": "phpunit",
+    "stan": "phpstan analyse --memory-limit=1G"
+},
     "authors": [
         {
             "name": "Emilie",
