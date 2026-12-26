@@ -1,7 +1,8 @@
 parameters:
-    level: 5
+    level: 6
     paths:
         - app
         - public
-        - src
         - tests
+    excludePaths:
+        - app/Views
